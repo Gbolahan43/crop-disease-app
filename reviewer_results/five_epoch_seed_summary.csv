@@ -1,0 +1,3 @@
+metric,mean,sample_sd
+validation_accuracy_percent,95.81531223916836,0.8459578774870581
+checkpoint_macro_f1,0.9583101529045767,0.008431316789971496

@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "epochs": 5,
+  "epoch5_logged_val_accuracy": 0.9536762833595276,
+  "epoch5_logged_val_loss": 0.14753344655036926,
+  "checkpoint_val_accuracy": 0.953790120646483,
+  "checkpoint_macro_f1": 0.9541322691995514,
+  "correct": 16760,
+  "validation_images": 17572
+}

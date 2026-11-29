@@ -1,0 +1,39 @@
+No.,Crop,Condition,Precision,Recall,F1-score,Support
+1,Apple,Apple scab,0.98,0.98,0.98,504
+2,Apple,Black rot,0.99,0.97,0.98,497
+3,Apple,Cedar apple rust,0.99,0.98,0.99,440
+4,Apple,Healthy,0.99,0.98,0.98,502
+5,Blueberry,Healthy,0.97,0.99,0.98,454
+6,Cherry,Powdery mildew,1.00,0.97,0.98,421
+7,Cherry,Healthy,0.98,1.00,0.99,456
+8,Maize,Grey leaf spot,0.96,0.91,0.93,410
+9,Maize,Common rust,0.99,0.99,0.99,477
+10,Maize,Northern leaf blight,0.93,0.98,0.95,477
+11,Maize,Healthy,1.00,1.00,1.00,465
+12,Grape,Black rot,0.99,0.98,0.98,472
+13,Grape,Esca (black measles),1.00,0.99,0.99,480
+14,Grape,Leaf blight (Isariopsis leaf spot),0.99,1.00,1.00,430
+15,Grape,Healthy,1.00,0.99,0.99,423
+16,Orange,Huanglongbing (citrus greening),0.96,1.00,0.98,503
+17,Peach,Bacterial spot,0.97,0.99,0.98,459
+18,Peach,Healthy,0.97,1.00,0.98,432
+19,Bell pepper,Bacterial spot,0.97,0.99,0.98,478
+20,Bell pepper,Healthy,0.97,0.98,0.97,497
+21,Potato,Early blight,0.98,0.98,0.98,485
+22,Potato,Late blight,0.90,0.99,0.94,485
+23,Potato,Healthy,0.97,1.00,0.98,456
+24,Raspberry,Healthy,0.99,0.99,0.99,445
+25,Soybean,Healthy,1.00,0.97,0.98,505
+26,Squash,Powdery mildew,0.98,0.99,0.99,434
+27,Strawberry,Leaf scorch,1.00,0.99,0.99,444
+28,Strawberry,Healthy,0.98,1.00,0.99,456
+29,Tomato,Bacterial spot,0.96,0.97,0.97,425
+30,Tomato,Early blight,0.96,0.93,0.94,480
+31,Tomato,Late blight,0.97,0.86,0.91,463
+32,Tomato,Leaf mold,1.00,0.96,0.98,470
+33,Tomato,Septoria leaf spot,0.98,0.95,0.97,436
+34,Tomato,Spider mites (two-spotted spider mite),0.94,0.99,0.96,435
+35,Tomato,Target spot,0.96,0.93,0.95,457
+36,Tomato,Yellow leaf curl virus,0.99,0.98,0.98,490
+37,Tomato,Mosaic virus,1.00,0.98,0.99,448
+38,Tomato,Healthy,0.99,0.98,0.98,481
